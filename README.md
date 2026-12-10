@@ -23,6 +23,45 @@ F1 by 0.65 points relative to the local H+ rerun. See the
 complete protocol, independent evaluator, per-sequence results, and limits of
 the comparison.
 
+## Video Results
+
+Both previews show zero-based frame 30 of the official rollercoaster clip,
+extracted from the recorded comparison videos.
+
+**Figure 6. Relative depth with Depth Anything V2-Small and VDA-S.**
+From left to right, the panels show the source RGB, framewise DA-V2-S,
+original VDA-S, and VDA-S with bidirectional flow fusion and edge gating.
+
+![Figure 6, frame 30. RGB, framewise DA-V2-S, original VDA-S, and flow-refined VDA-S](assets/figure-6-course-depth.png)
+
+**Figure 7. Metric inverse depth with Depth Pro 2-H+.**
+From left to right, the panels show the source RGB, original H+,
+H+ with Boundary Gate, and H+ with Same-Layer Sampling. The three depth
+panels share a fixed 0.017–0.158 m⁻¹ Viridis scale.
+
+![Figure 7, frame 30. RGB, original H+, H+ with Boundary Gate, and H+ with Same-Layer Sampling](assets/figure-7-same-layer.png)
+
+### Video Downloads
+
+[Download depth_results.zip from the v1.0 release](https://github.com/qingyangli310/AIAA3201_Depth_Estimation/releases/download/v1.0/depth_results.zip).
+All three videos cover the official source clip's full 70 frames at 24 FPS.
+
+| Video | Description |
+| --- | --- |
+| `rollercoaster_depth_h264.mp4` | Baseline depth comparison |
+| `rollercoaster_blur_h264.mp4` | VDA-S depth-aware background blur |
+| `rollercoaster_same_layer_h264.mp4` | Final H+ Same-Layer Sampling comparison |
+
+### Experiment Links
+
+- [Course Video Experiments](experiments/course_video/README.md)
+- [Sintel Same-Layer Sampling Experiments](experiments/sintel/same_layer/README.md)
+- [Evaluation Protocol](docs/evaluation_protocol.md)
+
+The original Table 4 run record is still pending. The Figure 7 video was
+regenerated from cached inputs and was verified visually. Independent
+reproduction of the Table 4 diagnostics remains pending.
+
 ## Repository layout
 
 ```text
