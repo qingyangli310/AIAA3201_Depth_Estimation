@@ -1,0 +1,10 @@
+{
+  "count": 654,
+  "split": "test",
+  "abs_rel": 0.1168542689498492,
+  "rmse_m": 0.4017259236035066,
+  "delta1": 0.8900424527286039,
+  "inference_ms": 3280.3711444965425,
+  "peak_gpu_allocated_mb": null,
+  "final_test_result": true
+}

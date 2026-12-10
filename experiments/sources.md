@@ -5,22 +5,15 @@ Development repository: [AIAA3201_project](https://github.com/qingyangli310/AIAA
 | Report | Original branch and commit | Evidence |
 | --- | --- | --- |
 | Table 1, Middlebury | `feat/static-depth`, [d2c1b53](https://github.com/qingyangli310/AIAA3201_project/tree/d2c1b53ffe89e851f782e6a6da6147a29266c1d1/results/middlebury) | `results/middlebury/{stereo_bm,stereo_bm_f2,stereo,stereoSGBM_B}/metrics_all.csv`, copied under `middlebury/source/`. |
-| Table 2, NYU | `feat/static-depth`, [d2c1b53](https://github.com/qingyangli310/AIAA3201_project/tree/d2c1b53ffe89e851f782e6a6da6147a29266c1d1/results/nyu) | The 795-image development `metrics.csv` and `summary.json` are under `nyu/source/`. The 654-image test run and its manifest remain unlocated. |
+| Table 2, NYU | UniDepthV2 code revision `8d8cfe4`; original CPU test archive `nyu_test654_cpu_r3_v1`. The 795-image development run is from `feat/static-depth`, [d2c1b53](https://github.com/qingyangli310/AIAA3201_project/tree/d2c1b53ffe89e851f782e6a6da6147a29266c1d1/results/nyu). | [Original 654-image CPU test record](nyu/source/nyu_test654_cpu_r3_v1/README.md), including `metrics.csv`, `summary.json`, and `run.json`. The 795-image development record is under [`nyu/source/`](nyu/source/). |
 | Table 3, Sintel | `part3`, [141524d](https://github.com/qingyangli310/AIAA3201_project/tree/141524d1d8bf527ab849275ff5e88f561a8329eb/docs/experiments/sintel_hplus) | [Final four-method JSON](sintel/same_layer/results/same_layer_warp_sintel23.json). |
 | Table 4, course video | `feat/video-depth`, [5308922](https://github.com/qingyangli310/AIAA3201_project/tree/5308922792f0143d0814ad108a11d1d8aefd496b) for course baselines. `part3`, [141524d](https://github.com/qingyangli310/AIAA3201_project/tree/141524d1d8bf527ab849275ff5e88f561a8329eb) for fusion code. | The final three-variant diagnostic and its run commit remain unlocated. The [follow-up release](https://github.com/qingyangli310/AIAA3201_project/releases/tag/project3-spring-followup-2026-12-07) tags `d4ad130a2b121c26ef69fb14aac50e11aa7ca519` and contains an earlier qualitative comparison. |
 
-Both original Release ZIPs were inspected, including the nested `depth_results.zip`, which contains two presentation videos. The follow-up preview JSON is explicitly qualitative and its runner produces ordinary fusion and a boundary gate. Neither release provides the missing test or final diagnostic records, or the cached prediction and flow arrays. The recorded server path begins at `/data/liqingyang/AIAA3201`. That mount and an authorized server endpoint were unavailable in the verification environment.
+Both original Release ZIPs were inspected, including the nested `depth_results.zip`, which contains two presentation videos. The follow-up preview JSON is explicitly qualitative and its runner produces ordinary fusion and a boundary gate. The course-video diagnostic record and cached prediction and flow arrays were outside those releases. The NYU test record was recovered separately from the original workspace archive.
 
-## NYU test rerun
+## NYU test verification and rerun
 
-From the repository root, place `nyu_depth_v2_labeled.mat` and the official `splits.mat` in `data/nyu`. Install the package with the static extras and provision UniDepth at `8d8cfe4c7ee15297099983607febf0d4f32eb3d6` with the `lpiccinelli/unidepth-v2-vits14` checkpoint. The recorded development environment used Python 3.10.12 and PyTorch 2.5.1 with CUDA 12.4. Use a CUDA-enabled environment for the default config.
-
-```bash
-python scripts/run_nyu.py --check-data
-python scripts/run_nyu.py --split test --limit 0 --output outputs/nyu_test_rerun
-```
-
-Preserve `run.json` with the 654 ordered image IDs, `metrics.csv`, `summary.json`, and per-image `pred_depth_m.npy`. Record the model revision and input checksums. Keep the full arrays outside Git.
+The recovered [CPU test record](nyu/source/nyu_test654_cpu_r3_v1/README.md) reproduces the report's averages from the original CSV. Its 654 IDs match the official test split in order. Use the [CPU rerun instructions](nyu/README.md#cpu-rerun) for a new run, with a fresh output directory and its own manifest and metrics. Keep the full prediction arrays outside Git.
 
 ## Course-video rerun inputs
 

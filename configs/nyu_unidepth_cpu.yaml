@@ -1,0 +1,17 @@
+experiment: nyu_unidepth_v2_vits_cpu
+model:
+  id: checkpoints/unidepth-v2-vits14
+  resolution_level: 3
+data:
+  root: data/nyu
+  split: test
+  limit: 0
+runtime:
+  device: cpu
+output:
+  directory: outputs/nyu_test654_cpu_rerun
+  preview_images: 3
+evaluation:
+  crop: [45, 471, 41, 601]
+  min_depth_m: 0.001
+  max_depth_m: 10.0
