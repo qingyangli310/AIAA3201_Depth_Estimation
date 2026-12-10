@@ -1,0 +1,18 @@
+experiment: nyu_unidepth_v2_vits
+model:
+  id: lpiccinelli/unidepth-v2-vits14
+  resolution_level: 3
+data:
+  root: data/nyu
+  split: test
+  limit: 0
+runtime:
+  device: cuda
+output:
+  directory: outputs/nyu_unidepth_test
+  preview_images: 3
+evaluation:
+  crop: [45, 471, 41, 601]
+  min_depth_m: 0.001
+  max_depth_m: 10.0
+

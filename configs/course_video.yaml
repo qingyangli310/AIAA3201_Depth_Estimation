@@ -1,0 +1,24 @@
+experiment: course_rollercoaster_video_depth
+models:
+  depth_anything_repo: external/Depth-Anything-V2
+  video_depth_anything_repo: external/Video-Depth-Anything
+data:
+  video: external/Video-Depth-Anything/assets/example_videos/davis_rollercoaster.mp4
+  frame_directory: data/davis_rollercoaster/frames
+  requested_frames: 100
+  frames: 70
+  short_clip_policy: use_all_available_without_duplication
+framewise:
+  encoder: vits
+  input_size: 518
+video:
+  encoder: vits
+  input_size: 518
+  max_resolution: 640
+runtime:
+  require_cuda: true
+  warmup_frames: 3
+output:
+  framewise: outputs/course_video/framewise_depth_anything
+  video: outputs/course_video/video_depth_anything
+

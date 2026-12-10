@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this repository."
+title: "Static and Video Depth Estimation with Flow-Guided Same-Layer Sampling"
+type: software
+authors:
+  - family-names: Li
+    given-names: Qingyang
+  - family-names: Wang
+    given-names: Yujia
+repository-code: "https://github.com/qingyangli310/AIAA3201_project"
+date-released: 2026-12-10
+version: 1.0.0

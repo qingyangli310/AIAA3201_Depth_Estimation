@@ -1,0 +1,24 @@
+experiment: sintel_depth_pro_2_hplus_same_layer
+data:
+  pass: clean
+  sequences: 23
+  frames: 1064
+  max_frames: 50
+fusion:
+  alpha: 0.45
+  fb_threshold: 1.5
+  photo_threshold: 0.08
+  depth_threshold: 0.08
+  motion_scale_pixels: 80
+  bidirectional: true
+  recursive: false
+sampling:
+  enabled: true
+  edge_ratio: 1.15
+  match_ratio: 1.15
+  minimum_layer_weight: 0.25
+evaluation:
+  filename: depths.npy
+  domain: inverse
+  jobs: 1
+

@@ -1,0 +1,19 @@
+# Install a CUDA-compatible PyTorch build for the assigned machine first.
+# xFormers is optional; the official model code has a fallback.
+numpy>=1.24,<2
+opencv-python>=4.8,<5
+matplotlib>=3.7
+imageio==2.37.0
+imageio-ffmpeg==0.4.7
+decord>=0.6.0
+einops>=0.4.1
+easydict>=1.10
+tqdm>=4.66
+PyYAML>=6.0
+natsort>=8.4
+scipy>=1.10
+
+# External 2026 baseline: install from the official checkout with `uv sync`.
+# https://github.com/apple-aiml-research/ml-depth-pro-2
+# Run scripts/run_depth_pro_2.py with that checkout's .venv/bin/python.
+

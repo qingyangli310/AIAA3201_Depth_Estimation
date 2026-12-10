@@ -1,0 +1,19 @@
+experiment: middlebury_stereo_baselines
+method: sgbm
+data:
+  root: data/middlebury/trainingQ
+  all_scenes: true
+output:
+  bm: outputs/middlebury/bm
+  sgbm: outputs/middlebury/sgbm
+evaluation:
+  disparity_metric: mae_px
+  report_valid_coverage: true
+parameters:
+  bm:
+    baseline: {block_size: 9, uniqueness_ratio: 10, speckle_window_size: 50}
+    tuned: {block_size: 9, uniqueness_ratio: 10, speckle_window_size: 100}
+  sgbm:
+    baseline: {uniqueness_ratio: 10}
+    tuned: {uniqueness_ratio: 15}
+
