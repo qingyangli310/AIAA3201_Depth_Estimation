@@ -1,0 +1,1017 @@
+{
+  "clip": "Course DAVIS rollercoaster, no ground-truth depth",
+  "source_dimensions_t_h_w": [
+    70,
+    540,
+    960
+  ],
+  "source_sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8",
+  "fps": 24,
+  "figure_frames_zero_indexed": [
+    30,
+    56,
+    66
+  ],
+  "display_range": [
+    0.016582344993948936,
+    0.15759443998336792
+  ],
+  "display_range_definition": "Spatially subsampled original H+ positive inverse depth P2/P98, fixed across all frames and variants",
+  "temporal_diagnostic": {
+    "resolution": [
+      480,
+      270
+    ],
+    "flow": "Farneback from RGB, forward and reverse, independent of the fusion RAFT fields",
+    "mask": "In frame, RGB luma error <= 20/255, forward-backward error <= 1 pixel at 480x270",
+    "units": "Mean absolute motion-aligned inverse-depth change in percent of shared display span",
+    "mean_valid_fraction": 0.8995884773662551,
+    "mean": {
+      "original": 0.9322705981003538,
+      "boundary_gate": 0.8399718328014616,
+      "same_layer": 0.831070950608001
+    },
+    "reduction_vs_original_percent": {
+      "boundary_gate": 9.900426494943137,
+      "same_layer": 10.855179568953787
+    },
+    "transitions": [
+      {
+        "transition_zero_indexed": [
+          0,
+          1
+        ],
+        "valid_fraction": 0.8944444444444445,
+        "scores": {
+          "original": 0.8362367021390069,
+          "boundary_gate": 0.7728989073720771,
+          "same_layer": 0.7578369649467376
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          1,
+          2
+        ],
+        "valid_fraction": 0.8888811728395062,
+        "scores": {
+          "original": 0.8457489995041568,
+          "boundary_gate": 0.7758513099581724,
+          "same_layer": 0.77357471877999
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          2,
+          3
+        ],
+        "valid_fraction": 0.892445987654321,
+        "scores": {
+          "original": 0.8160246904187229,
+          "boundary_gate": 0.7478870330502725,
+          "same_layer": 0.7466039325247679
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          3,
+          4
+        ],
+        "valid_fraction": 0.8923765432098766,
+        "scores": {
+          "original": 0.8457219208159336,
+          "boundary_gate": 0.7998253605310313,
+          "same_layer": 0.8021107027487006
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          4,
+          5
+        ],
+        "valid_fraction": 0.8876929012345679,
+        "scores": {
+          "original": 0.9185468330702447,
+          "boundary_gate": 0.8020358235712053,
+          "same_layer": 0.7819539216455549
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          5,
+          6
+        ],
+        "valid_fraction": 0.8846759259259259,
+        "scores": {
+          "original": 0.9011558757867781,
+          "boundary_gate": 0.7843852245973054,
+          "same_layer": 0.7712245693359326
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          6,
+          7
+        ],
+        "valid_fraction": 0.8966666666666666,
+        "scores": {
+          "original": 0.8850345622416809,
+          "boundary_gate": 0.8069808213370444,
+          "same_layer": 0.7990677351596146
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          7,
+          8
+        ],
+        "valid_fraction": 0.8878163580246914,
+        "scores": {
+          "original": 0.8413552346690082,
+          "boundary_gate": 0.7806827918816124,
+          "same_layer": 0.777773896822022
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          8,
+          9
+        ],
+        "valid_fraction": 0.8907947530864198,
+        "scores": {
+          "original": 0.8219762228394939,
+          "boundary_gate": 0.7606275558593039,
+          "same_layer": 0.7591290641826577
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          9,
+          10
+        ],
+        "valid_fraction": 0.8956944444444445,
+        "scores": {
+          "original": 0.8610497792619043,
+          "boundary_gate": 0.7785694158455558,
+          "same_layer": 0.7690207108538618
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          10,
+          11
+        ],
+        "valid_fraction": 0.9005246913580247,
+        "scores": {
+          "original": 0.8498592636827242,
+          "boundary_gate": 0.7673519041351288,
+          "same_layer": 0.7639456858503654
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          11,
+          12
+        ],
+        "valid_fraction": 0.8962037037037037,
+        "scores": {
+          "original": 0.841955093658734,
+          "boundary_gate": 0.759453017757621,
+          "same_layer": 0.751375478083421
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          12,
+          13
+        ],
+        "valid_fraction": 0.8877546296296296,
+        "scores": {
+          "original": 0.8228883948705259,
+          "boundary_gate": 0.7556373994274338,
+          "same_layer": 0.7496790147776307
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          13,
+          14
+        ],
+        "valid_fraction": 0.8892361111111111,
+        "scores": {
+          "original": 0.809087675371974,
+          "boundary_gate": 0.7470471809304707,
+          "same_layer": 0.7435932447134116
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          14,
+          15
+        ],
+        "valid_fraction": 0.8954166666666666,
+        "scores": {
+          "original": 0.8460193736015077,
+          "boundary_gate": 0.7718894006659988,
+          "same_layer": 0.7666530593308309
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          15,
+          16
+        ],
+        "valid_fraction": 0.8955478395061729,
+        "scores": {
+          "original": 0.8704597885334305,
+          "boundary_gate": 0.7778869173225635,
+          "same_layer": 0.7644584472301047
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          16,
+          17
+        ],
+        "valid_fraction": 0.8997376543209876,
+        "scores": {
+          "original": 0.8258611064727887,
+          "boundary_gate": 0.7340660870925293,
+          "same_layer": 0.7275354174830815
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          17,
+          18
+        ],
+        "valid_fraction": 0.8943287037037037,
+        "scores": {
+          "original": 0.8728882845479874,
+          "boundary_gate": 0.7612255160385747,
+          "same_layer": 0.7516408987621945
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          18,
+          19
+        ],
+        "valid_fraction": 0.8909645061728395,
+        "scores": {
+          "original": 0.8003112083364998,
+          "boundary_gate": 0.7247955165539575,
+          "same_layer": 0.7170281434396802
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          19,
+          20
+        ],
+        "valid_fraction": 0.9033487654320987,
+        "scores": {
+          "original": 0.8823669812237872,
+          "boundary_gate": 0.7991090136477599,
+          "same_layer": 0.7894431603067098
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          20,
+          21
+        ],
+        "valid_fraction": 0.9158256172839506,
+        "scores": {
+          "original": 0.8477972380859203,
+          "boundary_gate": 0.7518349076564768,
+          "same_layer": 0.7417865678442737
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          21,
+          22
+        ],
+        "valid_fraction": 0.9070679012345679,
+        "scores": {
+          "original": 0.7891162346806001,
+          "boundary_gate": 0.7105550160427069,
+          "same_layer": 0.7180640683781716
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          22,
+          23
+        ],
+        "valid_fraction": 0.9132870370370371,
+        "scores": {
+          "original": 0.8409931397709989,
+          "boundary_gate": 0.7378699823320833,
+          "same_layer": 0.7204433604348593
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          23,
+          24
+        ],
+        "valid_fraction": 0.9135570987654321,
+        "scores": {
+          "original": 0.7613420864890967,
+          "boundary_gate": 0.6860798446237657,
+          "same_layer": 0.6957045845906231
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          24,
+          25
+        ],
+        "valid_fraction": 0.930625,
+        "scores": {
+          "original": 0.7812269249123421,
+          "boundary_gate": 0.6768380039129429,
+          "same_layer": 0.6727033854263699
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          25,
+          26
+        ],
+        "valid_fraction": 0.9331944444444444,
+        "scores": {
+          "original": 0.7578965710836191,
+          "boundary_gate": 0.6638233093856514,
+          "same_layer": 0.6632374025249187
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          26,
+          27
+        ],
+        "valid_fraction": 0.9198842592592592,
+        "scores": {
+          "original": 0.7888595650413135,
+          "boundary_gate": 0.7064144534538408,
+          "same_layer": 0.706087527827731
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          27,
+          28
+        ],
+        "valid_fraction": 0.9243672839506173,
+        "scores": {
+          "original": 0.8025907715658288,
+          "boundary_gate": 0.7147532034010236,
+          "same_layer": 0.7117730616708946
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          28,
+          29
+        ],
+        "valid_fraction": 0.9343132716049383,
+        "scores": {
+          "original": 0.7378244934381473,
+          "boundary_gate": 0.6368054243754556,
+          "same_layer": 0.6324172734146949
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          29,
+          30
+        ],
+        "valid_fraction": 0.9351234567901234,
+        "scores": {
+          "original": 0.8069497799139591,
+          "boundary_gate": 0.7131478004400814,
+          "same_layer": 0.6981770834735427
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          30,
+          31
+        ],
+        "valid_fraction": 0.9355015432098766,
+        "scores": {
+          "original": 0.8033399761256638,
+          "boundary_gate": 0.7077556740906538,
+          "same_layer": 0.6892900726468157
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          31,
+          32
+        ],
+        "valid_fraction": 0.9389814814814815,
+        "scores": {
+          "original": 0.7491631987897686,
+          "boundary_gate": 0.6430691872805568,
+          "same_layer": 0.632340536705233
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          32,
+          33
+        ],
+        "valid_fraction": 0.9354938271604938,
+        "scores": {
+          "original": 0.7101351312612941,
+          "boundary_gate": 0.6245105854029277,
+          "same_layer": 0.6222533538356853
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          33,
+          34
+        ],
+        "valid_fraction": 0.9132021604938272,
+        "scores": {
+          "original": 0.7717233785866788,
+          "boundary_gate": 0.70419012084165,
+          "same_layer": 0.7036408692783903
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          34,
+          35
+        ],
+        "valid_fraction": 0.9164969135802469,
+        "scores": {
+          "original": 0.7278106624420335,
+          "boundary_gate": 0.6331910386749762,
+          "same_layer": 0.6225127891336777
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          35,
+          36
+        ],
+        "valid_fraction": 0.9073611111111111,
+        "scores": {
+          "original": 0.7248031943527524,
+          "boundary_gate": 0.646788998239759,
+          "same_layer": 0.6482666442798918
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          36,
+          37
+        ],
+        "valid_fraction": 0.9095987654320987,
+        "scores": {
+          "original": 0.7343639526629849,
+          "boundary_gate": 0.6655621244202786,
+          "same_layer": 0.6644989969580997
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          37,
+          38
+        ],
+        "valid_fraction": 0.9212885802469136,
+        "scores": {
+          "original": 0.8002394663241036,
+          "boundary_gate": 0.6955611005658305,
+          "same_layer": 0.6734804116872145
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          38,
+          39
+        ],
+        "valid_fraction": 0.9211805555555556,
+        "scores": {
+          "original": 0.7388859284823123,
+          "boundary_gate": 0.6724970755426202,
+          "same_layer": 0.6803934439323511
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          39,
+          40
+        ],
+        "valid_fraction": 0.9059413580246913,
+        "scores": {
+          "original": 0.8456813027835988,
+          "boundary_gate": 0.7425248748832382,
+          "same_layer": 0.7259454526767057
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          40,
+          41
+        ],
+        "valid_fraction": 0.9011033950617284,
+        "scores": {
+          "original": 0.7276462089452631,
+          "boundary_gate": 0.6472697275126977,
+          "same_layer": 0.6446963440047514
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          41,
+          42
+        ],
+        "valid_fraction": 0.9083410493827161,
+        "scores": {
+          "original": 0.6906532121608339,
+          "boundary_gate": 0.6136467890574167,
+          "same_layer": 0.6136268515476426
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          42,
+          43
+        ],
+        "valid_fraction": 0.9031404320987654,
+        "scores": {
+          "original": 0.7274128203732904,
+          "boundary_gate": 0.6220262395939105,
+          "same_layer": 0.6132716501571533
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          43,
+          44
+        ],
+        "valid_fraction": 0.9053395061728395,
+        "scores": {
+          "original": 0.7849160659548524,
+          "boundary_gate": 0.6806358724932277,
+          "same_layer": 0.6701813523576761
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          44,
+          45
+        ],
+        "valid_fraction": 0.9010185185185186,
+        "scores": {
+          "original": 0.8053584116389866,
+          "boundary_gate": 0.7215237010265948,
+          "same_layer": 0.7173681956250203
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          45,
+          46
+        ],
+        "valid_fraction": 0.8995293209876544,
+        "scores": {
+          "original": 0.7434905438349063,
+          "boundary_gate": 0.657792935052523,
+          "same_layer": 0.6581473521517375
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          46,
+          47
+        ],
+        "valid_fraction": 0.896875,
+        "scores": {
+          "original": 0.8268370950464933,
+          "boundary_gate": 0.7529296131620867,
+          "same_layer": 0.7541363484845228
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          47,
+          48
+        ],
+        "valid_fraction": 0.894891975308642,
+        "scores": {
+          "original": 0.8167704275855536,
+          "boundary_gate": 0.6698109192050612,
+          "same_layer": 0.6516305933927945
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          48,
+          49
+        ],
+        "valid_fraction": 0.893233024691358,
+        "scores": {
+          "original": 0.8628672710949364,
+          "boundary_gate": 0.6829389231823113,
+          "same_layer": 0.6413496080214052
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          49,
+          50
+        ],
+        "valid_fraction": 0.9040354938271605,
+        "scores": {
+          "original": 3.846270414572197,
+          "boundary_gate": 3.913933451883954,
+          "same_layer": 3.9420622648456005
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          50,
+          51
+        ],
+        "valid_fraction": 0.8924691358024691,
+        "scores": {
+          "original": 1.0470137438756522,
+          "boundary_gate": 0.9455353690753692,
+          "same_layer": 0.9222620621172628
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          51,
+          52
+        ],
+        "valid_fraction": 0.8891512345679012,
+        "scores": {
+          "original": 1.0865274940956426,
+          "boundary_gate": 0.9694791212379295,
+          "same_layer": 0.9510164092882615
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          52,
+          53
+        ],
+        "valid_fraction": 0.8902777777777777,
+        "scores": {
+          "original": 1.0751586554476755,
+          "boundary_gate": 1.009994948036132,
+          "same_layer": 1.0123061305873804
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          53,
+          54
+        ],
+        "valid_fraction": 0.8961419753086419,
+        "scores": {
+          "original": 1.0639976952660073,
+          "boundary_gate": 0.9558053743689119,
+          "same_layer": 0.9430899488806729
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          54,
+          55
+        ],
+        "valid_fraction": 0.8890200617283951,
+        "scores": {
+          "original": 1.1533690069363347,
+          "boundary_gate": 1.0079032019278635,
+          "same_layer": 0.9843144447633521
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          55,
+          56
+        ],
+        "valid_fraction": 0.8777777777777778,
+        "scores": {
+          "original": 1.1405243797802012,
+          "boundary_gate": 1.0195762630334608,
+          "same_layer": 1.0092256821310586
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          56,
+          57
+        ],
+        "valid_fraction": 0.8922993827160494,
+        "scores": {
+          "original": 0.9785047452278477,
+          "boundary_gate": 0.8548377795809372,
+          "same_layer": 0.831088779325446
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          57,
+          58
+        ],
+        "valid_fraction": 0.8750848765432099,
+        "scores": {
+          "original": 1.061311704042401,
+          "boundary_gate": 0.9734748788903821,
+          "same_layer": 0.9581751723733264
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          58,
+          59
+        ],
+        "valid_fraction": 0.8762731481481482,
+        "scores": {
+          "original": 1.0641421699745155,
+          "boundary_gate": 0.9698045608384659,
+          "same_layer": 0.9546450360671511
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          59,
+          60
+        ],
+        "valid_fraction": 0.869320987654321,
+        "scores": {
+          "original": 1.1852986605294127,
+          "boundary_gate": 1.0773002659696234,
+          "same_layer": 1.0605540786709844
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          60,
+          61
+        ],
+        "valid_fraction": 0.8941975308641975,
+        "scores": {
+          "original": 0.9731496869607744,
+          "boundary_gate": 0.8928156398140223,
+          "same_layer": 0.8811828665128548
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          61,
+          62
+        ],
+        "valid_fraction": 0.8913348765432099,
+        "scores": {
+          "original": 1.0179967829630738,
+          "boundary_gate": 0.8951348303919706,
+          "same_layer": 0.8784248856059231
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          62,
+          63
+        ],
+        "valid_fraction": 0.8936574074074074,
+        "scores": {
+          "original": 1.2817518747398786,
+          "boundary_gate": 1.094083603907593,
+          "same_layer": 1.0588795755208873
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          63,
+          64
+        ],
+        "valid_fraction": 0.88625,
+        "scores": {
+          "original": 1.09624948618057,
+          "boundary_gate": 0.9514071514570437,
+          "same_layer": 0.9378139801968857
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          64,
+          65
+        ],
+        "valid_fraction": 0.8600925925925926,
+        "scores": {
+          "original": 1.291699329927055,
+          "boundary_gate": 1.1795431183703549,
+          "same_layer": 1.1668648435214466
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          65,
+          66
+        ],
+        "valid_fraction": 0.8598225308641976,
+        "scores": {
+          "original": 1.1700795296212163,
+          "boundary_gate": 1.0825927460486686,
+          "same_layer": 1.076080073860052
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          66,
+          67
+        ],
+        "valid_fraction": 0.8920138888888889,
+        "scores": {
+          "original": 1.1423619329584718,
+          "boundary_gate": 1.0330698705802128,
+          "same_layer": 1.0135751964269155
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          67,
+          68
+        ],
+        "valid_fraction": 0.8690200617283951,
+        "scores": {
+          "original": 1.1176799563139235,
+          "boundary_gate": 1.0307090712862141,
+          "same_layer": 1.0227829411065303
+        }
+      },
+      {
+        "transition_zero_indexed": [
+          68,
+          69
+        ],
+        "valid_fraction": 0.8730478395061728,
+        "scores": {
+          "original": 1.0323409750365453,
+          "boundary_gate": 0.9105015731737742,
+          "same_layer": 0.8884772707099645
+        }
+      }
+    ]
+  },
+  "edge_strength_diagnostic": {
+    "units": "Percent of original H+ Sobel gradient magnitude on its strongest 10% per frame, averaged across frames",
+    "mean": {
+      "original": 100.0,
+      "boundary_gate": 99.50968331526286,
+      "same_layer": 99.68112687805383
+    }
+  },
+  "inference": {
+    "model": "depthpro2-h",
+    "upstream_repository": "apple-aiml-research/ml-depth-pro-2",
+    "upstream_commit": null,
+    "source_video": "davis_rollercoaster.mp4",
+    "source_video_sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8",
+    "depth_type": "metric",
+    "unit": "meter",
+    "mode": "buffered",
+    "window": 50,
+    "overlap": 0,
+    "precision": "bf16",
+    "device": "cuda",
+    "gpu_name": "NVIDIA RTX A6000",
+    "python_version": "3.14.6",
+    "pytorch_version": "2.9.1+cu126",
+    "model_load_seconds": 2.1891742097213864,
+    "inference_seconds_excluding_model_load_and_output_io": 15.580265309661627,
+    "frames": 70,
+    "source_fps": 24.0,
+    "mean_ms_per_frame": 222.5752187094518,
+    "throughput_fps": 4.49286315789447,
+    "peak_gpu_memory_mb_inference": 13741.19287109375,
+    "prediction_shape": [
+      70,
+      540,
+      960
+    ],
+    "prediction_dtype": "float32",
+    "focallength_px_median": 672.7127075195312,
+    "focallength_px_min": 672.7127075195312,
+    "focallength_px_max": 672.7127075195312,
+    "preview_inverse_depth_percentiles": [
+      0.0051925629517063495,
+      0.16499566897749898
+    ]
+  },
+  "fusion_flow": {
+    "model": "torchvision RAFT-Small",
+    "weights": "Raft_Small_Weights.C_T_V2",
+    "frames": 70,
+    "transitions": 69,
+    "flow_shape": [
+      540,
+      960,
+      2
+    ],
+    "device": "cuda",
+    "gpu_name": "NVIDIA RTX A6000",
+    "precision": "fp32",
+    "inference_seconds": 6.1846516244113445,
+    "mean_ms_per_transition": 89.63263223784557,
+    "peak_gpu_memory_mb": 1839.72314453125,
+    "pytorch_version": "2.9.1+cu126",
+    "torchvision_version": "0.24.1+cu126",
+    "python_version": "3.14.6",
+    "flow_file": "flow/flows.npz"
+  },
+  "fusion_configuration": {
+    "boundary_gate": {
+      "frames": 70,
+      "base_configuration": {
+        "alpha": 0.45,
+        "fb_threshold": 1.5,
+        "photo_threshold": 0.08,
+        "depth_threshold": 0.08,
+        "pyr_scale": 0.5,
+        "levels": 4,
+        "winsize": 21,
+        "iterations": 5,
+        "poly_n": 7,
+        "poly_sigma": 1.5
+      },
+      "advanced_configuration": {
+        "scale_shift": false,
+        "bidirectional": true,
+        "boundary_protection": true,
+        "radius": 1,
+        "temporal_decay": 0.5,
+        "huber_delta": 0.03,
+        "huber_iterations": 6,
+        "min_fit_pixels": 256,
+        "scale_min": 0.5,
+        "scale_max": 2.0,
+        "shift_limit_fraction": 0.5,
+        "boundary_dilation": 3,
+        "rgb_boundary_threshold": 0.12,
+        "depth_boundary_threshold": 0.08,
+        "depth_ratio_boundary": 0.0,
+        "flow_boundary_threshold": 1.0,
+        "include_fb_boundary": true,
+        "boundary_weight_scale": 0.5,
+        "motion_scale_pixels": 80.0
+      },
+      "mean_reliable_fraction": 0.8371445519179894
+    },
+    "same_layer": {
+      "frames": 70,
+      "base_configuration": {
+        "alpha": 0.45,
+        "fb_threshold": 1.5,
+        "photo_threshold": 0.08,
+        "depth_threshold": 0.08,
+        "pyr_scale": 0.5,
+        "levels": 4,
+        "winsize": 21,
+        "iterations": 5,
+        "poly_n": 7,
+        "poly_sigma": 1.5
+      },
+      "advanced_configuration": {
+        "scale_shift": false,
+        "bidirectional": true,
+        "boundary_protection": false,
+        "radius": 1,
+        "temporal_decay": 0.5,
+        "huber_delta": 0.03,
+        "huber_iterations": 6,
+        "min_fit_pixels": 256,
+        "scale_min": 0.5,
+        "scale_max": 2.0,
+        "shift_limit_fraction": 0.5,
+        "boundary_dilation": 3,
+        "rgb_boundary_threshold": 0.12,
+        "depth_boundary_threshold": 0.08,
+        "depth_ratio_boundary": 0.0,
+        "flow_boundary_threshold": 1.0,
+        "include_fb_boundary": true,
+        "boundary_weight_scale": 0.5,
+        "motion_scale_pixels": 80.0
+      },
+      "mean_reliable_fraction": 0.8415533647486773,
+      "same_layer_sampling": {
+        "edge_ratio": 1.15,
+        "match_ratio": 1.15,
+        "min_layer_weight": 0.25,
+        "depth_floor": 0.0001494246870279312
+      }
+    }
+  }
+}

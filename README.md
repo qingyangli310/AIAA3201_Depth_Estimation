@@ -58,9 +58,10 @@ All three videos cover the official source clip's full 70 frames at 24 FPS.
 - [Sintel Same-Layer Sampling Experiments](experiments/sintel/same_layer/README.md)
 - [Evaluation Protocol](docs/evaluation_protocol.md)
 
-The original Table 4 run record is still pending. The Figure 7 video was
-regenerated from cached inputs and was verified visually. Independent
-reproduction of the Table 4 diagnostics remains pending.
+The [original Table 4 run record](experiments/course_video/source/hplus_course_rollercoaster_20261210/README.md)
+includes all 69 transition scores, the run configuration, and the evaluator
+for cached predictions. The Figure 7 video was regenerated from cached
+inputs and was verified visually.
 
 ## Repository layout
 

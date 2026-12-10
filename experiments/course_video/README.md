@@ -8,8 +8,13 @@ python scripts/run_course_video.py framewise
 python scripts/run_course_video.py video
 ```
 
-Both modes use the same decoded clip. The linked source contains 70 frames
-rather than the requested 100; the pipeline uses all available frames without
-duplication. See the [source index](../sources.md) for the original workflow
-and the inputs needed to rerun the final H+ refinement.
+Both modes use all 70 frames available in the supplied clip, as confirmed by
+the course instructor.
+
+## Table 4 H+ comparison
+
+The [original course-server record](source/hplus_course_rollercoaster_20261210/README.md)
+contains the three-variant results, 69 transition scores, exact scoring
+protocol, and run configuration. See the [reproduction commands](../sources.md#course-video-rerun-inputs)
+to regenerate the predictions and diagnostics.
 
